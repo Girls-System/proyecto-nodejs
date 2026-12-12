@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Node.js | Girls System</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <nav class="navbar navbar-expand-lg sticky-top barra-node">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+        <i class="bi bi-hexagon-fill verde-node"></i>
+        <span>Node<span class="verde-node">.js</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navNode">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navNode">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#girls-system">Girls System</a></li>
+          <li class="nav-item"><a class="nav-link" href="#fundamentos">Fundamentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#versiones">Historia y Versiones</a></li>
+          <li class="nav-item"><a class="nav-link" href="#instalacion">Instalación y NVM</a></li>
+          <li class="nav-item"><a class="nav-link" href="#arquitectura">MVC y API</a></li>
+          <li class="nav-item"><a class="nav-link" href="#seguridad">BD y Seguridad</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-verde btn-sm px-3" href="https://nodejs.org/" target="_blank" rel="noopener">
+              <i class="bi bi-box-arrow-up-right me-1"></i> Sitio Oficial
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Portada principal -->
+  <header class="py-5 portada-node">
+    <div class="container py-lg-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="badge badge-node mb-3 px-3 py-2">
+            <i class="bi bi-mortarboard-fill me-1"></i> Universidad Boliviana de Informática • La Paz
+          </span>
+          <h1 class="display-5 fw-extrabold mb-3">
+            JavaScript en el <span class="texto-degradado">servidor</span> con Node.js
+          </h1>
+          <p class="texto-suave lead mb-4">
+            Entorno de ejecución multiplataforma que lleva JavaScript fuera del navegador mediante el motor <strong>V8</strong> y la biblioteca <strong>libuv</strong> para leer archivos, conectar bases de datos y responder solicitudes.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="https://nodejs.org/" target="_blank" rel="noopener" class="btn btn-verde px-4">
+              <i class="bi bi-globe me-1"></i> Página Oficial
+            </a>
+            <a href="https://nodejs.org/es/download" target="_blank" rel="noopener" class="btn btn-borde-node px-4">
+              <i class="bi bi-download me-1"></i> Descargar LTS
+            </a>
+            <a href="https://nodejs.org/docs/latest/api/" target="_blank" rel="noopener" class="btn btn-borde-node px-4">
+              <i class="bi bi-book me-1"></i> Documentación
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="caja-codigo shadow-lg">
+            <div class="barra-terminal d-flex justify-content-between align-items-center px-3 py-2">
+              <div class="d-flex gap-1">
+                <span class="punto rojo"></span>
+                <span class="punto amarillo"></span>
+                <span class="punto verde"></span>
+              </div>
+              <small class="texto-suave">saludo.js</small>
+            </div>
+            <div class="p-3">
+              <pre class="mb-2"><code><span class="palabra-clave">console</span>.<span class="funcion">log</span>(<span class="cadena">"Hola, estamos ejecutando JavaScript con Node.js"</span>);</code></pre>
+              <div class="border-top border-secondary border-opacity-25 pt-2 small">
+                <span class="verde-node">$</span> node saludo.js
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Girls System -->
+  <section id="girls-system" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <span class="badge badge-node mb-2">Ingeniería en Sistemas • Tecnología II</span>
+        <h2 class="display-6 fw-bold texto-degradado">Girls System</h2>
+        <p class="texto-suave mb-0">Docente: Ing. Daniel Huasebe Rodriguez</p>
+      </div>
+
+      <div class="row g-3 justify-content-center">
+        <div class="col-sm-6 col-md-3">
+          <div class="card tarjeta-integrante h-100 text-center p-4">
+            <div class="icono-integrante mx-auto mb-3"><i class="bi bi-person-fill"></i></div>
+            <span class="badge badge-node mx-auto mb-2">Integrante</span>
+            <h6 class="fw-bold mb-0">Cajchaya Mamani Abril Ines</h6>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-3">
+          <div class="card tarjeta-integrante h-100 text-center p-4">
+            <div class="icono-integrante mx-auto mb-3"><i class="bi bi-person-fill"></i></div>
+            <span class="badge badge-node mx-auto mb-2">Integrante</span>
+            <h6 class="fw-bold mb-0">Fernandez Velarde Yesica Sharlin</h6>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-3">
+          <div class="card tarjeta-integrante h-100 text-center p-4">
+            <div class="icono-integrante mx-auto mb-3"><i class="bi bi-person-fill"></i></div>
+            <span class="badge badge-node mx-auto mb-2">Integrante</span>
+            <h6 class="fw-bold mb-0">Pañuni Nina Zaida Alina</h6>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-3">
+          <div class="card tarjeta-integrante h-100 text-center p-4">
+            <div class="icono-integrante mx-auto mb-3"><i class="bi bi-person-fill"></i></div>
+            <span class="badge badge-node mx-auto mb-2">Integrante</span>
+            <h6 class="fw-bold mb-0">Usnayo Quispe Geraldine Camila</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fundamentos de Node.js -->
+  <section id="fundamentos" class="py-5 seccion-alterna">
+    <div class="container">
+      <div class="mb-4">
+        <h2 class="fw-bold mb-2">Fundamentos de Node.js</h2>
+        <p class="texto-suave mb-0">
+          Node.js es un entorno de ejecución de JavaScript fuera del navegador. Incluye el motor <strong>V8</strong> (traduce y ejecuta rápido el código) y <strong>libuv</strong> (organiza tareas pesadas como archivos y red para que el programa no se trabe).
+        </p>
+      </div>
+
+      <div class="row g-3 mb-4">
+        <div class="col-md-4">
+          <div class="card tarjeta-node h-100 p-4">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-lightning-charge-fill verde-node fs-5"></i>
+              <h6 class="fw-bold mb-0">Asíncrono y no bloqueante</h6>
+            </div>
+            <p class="small texto-suave mb-0">Inicia tareas que tardan (como consultar una base de datos) sin detener toda la atención del servidor mientras llega la respuesta.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card tarjeta-node h-100 p-4">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-broadcast verde-node fs-5"></i>
+              <h6 class="fw-bold mb-0">Basado en eventos</h6>
+            </div>
+            <p class="small texto-suave mb-0">Reacciona ante sucesos: llega una solicitud HTTP, se recibe un mensaje, termina la lectura de un archivo o ocurre un error.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card tarjeta-node h-100 p-4">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-cpu-fill verde-node fs-5"></i>
+              <h6 class="fw-bold mb-0">Modelo de un hilo principal</h6>
+            </div>
+            <p class="small texto-suave mb-0">Ejecuta JavaScript en un hilo principal; las tareas de E/S se delegan al sistema operativo o trabajadores internos y los cálculos pesados usan Worker Threads.</p>
+          </div>
+        </div>
+      </div>
+
+      <h5 class="fw-bold verde-node mb-3">Diferencia entre JavaScript y Node.js</h5>
+      <div class="table-responsive card tarjeta-node mb-4">
+        <table class="table table-dark table-hover align-middle mb-0">
+          <thead>
+            <tr>
+              <th>Aspecto</th>
+              <th>JavaScript</th>
+              <th>Node.js</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="fw-bold verde-node">Qué es</td>
+              <td>Lenguaje de programación con sus reglas y sintaxis.</td>
+              <td>Entorno de ejecución para correr JavaScript fuera del navegador.</td>
+            </tr>
+            <tr>
+              <td class="fw-bold verde-node">Dónde se utiliza</td>
+              <td>Principalmente en navegadores (Chrome, Firefox, Edge) y en otros entornos con Node.js.</td>
+              <td>En computadoras, servidores y sistemas backend.</td>
+            </tr>
+            <tr>
+              <td class="fw-bold verde-node">Herramientas</td>
+              <td>Funciones básicas para datos, textos, fechas o elementos visuales.</td>
+              <td>Leer y guardar archivos, abrir puertos de red y conectar bases de datos.</td>
+            </tr>
+            <tr>
+              <td class="fw-bold verde-node">Ejemplo práctico</td>
+              <td>Validar un correo en un formulario o abrir un menú.</td>
+              <td>Recibir una compra, revisar stock en BD y confirmar el pedido.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card tarjeta-node h-100 p-4">
+            <h6 class="fw-bold verde-node mb-2"><i class="bi bi-building-check me-1"></i> Aplicaciones y empresas reales</h6>
+            <p class="small texto-suave mb-2">Se usa en comercio electrónico, mensajería, apps móviles, educación virtual y reservas.</p>
+            <ul class="small texto-suave mb-0">
+              <li><strong>PayPal</strong> (<a href="https://www.paypal.com/" target="_blank" rel="noopener">paypal.com</a>): partes de sus apps web, como el resumen de cuentas.</li>
+              <li><strong>Netflix</strong> (<a href="https://www.netflix.com/" target="_blank" rel="noopener">netflix.com</a>): servicios que dirigen solicitudes a APIs y adaptan respuestas a distintos dispositivos.</li>
+              <li><strong>LinkedIn</strong> (<a href="https://www.linkedin.com/" target="_blank" rel="noopener">linkedin.com</a>): artículos técnicos históricos sobre servidores para su app móvil.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card tarjeta-node h-100 p-4">
+            <h6 class="fw-bold verde-node mb-2"><i class="bi bi-laptop me-1"></i> Aplicación en Ingeniería de Sistemas</h6>
+            <p class="small texto-suave mb-0">
+              Permite practicar backend, APIs, bases de datos, redes, autenticación, pruebas y despliegue. Ejemplo académico: sistema de inventario para una tienda donde la interfaz muestra productos, Node.js recibe solicitudes, la BD guarda nombre, precio y cantidad, y el servidor informa si hubo registro o falta de stock.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Historia y Versiones -->
+  <section id="versiones" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold mb-2">Contexto histórico, evolución y versiones</h2>
+      <p class="texto-suave mb-4">
+        Creado por <strong>Ryan Dahl</strong> y presentado en <strong>2009</strong>. Con el tiempo creció NPM, hubo separación y reunificación con <code>io.js</code> (2014–2015) y se consolidaron las líneas LTS y Current.
+      </p>
+
+      <div class="row g-3 mb-3">
+        <div class="col-md-6">
+          <div class="card tarjeta-node borde-destacado h-100 p-4">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h6 class="fw-bold verde-node mb-0">LTS (Long Term Support)</h6>
+              <span class="badge badge-node">Recomendada</span>
+            </div>
+            <p class="small texto-suave mb-0">Soporte y mantenimiento prolongado. Conviene para empresas, instituciones y proyectos universitarios que buscan estabilidad.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card tarjeta-node h-100 p-4">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h6 class="fw-bold text-light mb-0">Current</h6>
+              <span class="badge bg-secondary">Novedades</span>
+            </div>
+            <p class="small texto-suave mb-0">Recibe las novedades más recientes antes del ciclo LTS. Conviene para pruebas, aprendizaje y evaluación técnica.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="aviso-node p-3 small d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <span>Revisa siempre el calendario oficial antes de elegir una versión LTS vigente.</span>
+        <a href="https://nodejs.org/en/about/previous-releases" target="_blank" rel="noopener" class="fw-semibold text-decoration-none">
+          Ver calendario de versiones <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instalación y NVM -->
+  <section id="instalacion" class="py-5 seccion-alterna">
+    <div class="container">
+      <h2 class="fw-bold mb-2">Instalación multiplataforma y NVM</h2>
+      <p class="texto-suave mb-4">
+        Descarga la versión <strong>LTS</strong> desde <a href="https://nodejs.org/" target="_blank" rel="noopener">https://nodejs.org/</a> y comprueba en terminal con <code>node -v</code> y <code>npm -v</code>.
+      </p>
+
+      <ul class="nav nav-pills gap-2 mb-3" role="tablist">
+        <li class="nav-item">
+          <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tab-sistemas" type="button">Windows / macOS / Linux</button>
+        </li>
+        <li class="nav-item">
+          <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-nvm" type="button">Gestor NVM</button>
+        </li>
+      </ul>
+
+      <div class="tab-content">
+        <div class="tab-pane fade show active" id="tab-sistemas">
+          <div class="row g-3 align-items-center">
+            <div class="col-md-7">
+              <div class="card tarjeta-node p-4">
+                <ul class="small texto-suave mb-0 lh-lg">
+                  <li><strong>Windows:</strong> descarga el instalador LTS, conserva NPM y la opción de agregar al <code>PATH</code>.</li>
+                  <li><strong>macOS:</strong> usa el instalador oficial de nodejs.org o el gestor <strong>Homebrew</strong>.</li>
+                  <li><strong>Linux:</strong> emplea el gestor de paquetes de tu distribución o las instrucciones oficiales.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-5">
+              <div class="caja-codigo p-3 small">
+                <div class="texto-suave mb-1"># Comprobar instalación</div>
+                <div><span class="verde-node">$</span> node -v</div>
+                <div><span class="verde-node">$</span> npm -v</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="tab-nvm">
+          <div class="row g-3 align-items-center">
+            <div class="col-md-6">
+              <div class="card tarjeta-node p-4">
+                <h6 class="fw-bold verde-node">Node Version Manager (NVM)</h6>
+                <p class="small texto-suave mb-0">
+                  Permite tener varias versiones de Node.js en una misma computadora (por ejemplo Node.js 18 y Node.js 22) y alternar entre ellas según el proyecto sin desinstalar nada.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="caja-codigo p-3 small">
+                <div><span class="verde-node">$</span> nvm install --lts</div>
+                <div><span class="verde-node">$</span> nvm list</div>
+                <div><span class="verde-node">$</span> nvm use &lt;version&gt;</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Arquitectura y API -->
+  <section id="arquitectura" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Entorno, MVC, Frameworks y API REST</h2>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="card tarjeta-node h-100 p-4">
+            <h6 class="fw-bold verde-node mb-2"><i class="bi bi-box-seam me-1"></i> NPM y package.json</h6>
+            <p class="small texto-suave mb-3">Inicializa el proyecto con <code>npm init -y</code> e instala dependencias como Express con <code>npm install express</code>.</p>
+            <div class="caja-codigo p-2 small mt-auto">
+              <code>mkdir tienda-node && cd tienda-node<br>npm init -y<br>npm install express</code>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card tarjeta-node h-100 p-4">
+            <h6 class="fw-bold verde-node mb-2"><i class="bi bi-folder2-open me-1"></i> Arquitectura MVC</h6>
+            <p class="small texto-suave mb-2">
+              Organiza el código en <strong>Modelo</strong>, <strong>Vista</strong> y <strong>Controlador</strong>, junto con rutas y middlewares.
+            </p>
+            <div class="aviso-node p-2 small mt-auto">
+              <strong>Flujo:</strong> <code>GET /productos</code> → Controlador → Modelo → JSON
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card tarjeta-node h-100 p-4">
+            <h6 class="fw-bold verde-node mb-2"><i class="bi bi-globe2 me-1"></i> Express, NestJS y REST</h6>
+            <p class="small texto-suave mb-3">
+              <a href="https://expressjs.com/" target="_blank" rel="noopener">Express.js</a> es flexible para empezar; <a href="https://nestjs.com/" target="_blank" rel="noopener">NestJS</a> usa TypeScript con módulos y servicios.
+            </p>
+            <div class="d-flex flex-wrap gap-1 mt-auto">
+              <span class="badge bg-success-subtle text-success border border-success">GET</span>
+              <span class="badge bg-primary-subtle text-primary border border-primary">POST</span>
+              <span class="badge bg-warning-subtle text-warning border border-warning">PUT</span>
+              <span class="badge bg-info-subtle text-info border border-info">PATCH</span>
+              <span class="badge bg-danger-subtle text-danger border border-danger">DELETE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BD, Seguridad, Event Loop y PM2 -->
+  <section id="seguridad" class="py-5 seccion-alterna">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Bases de datos, seguridad, Event Loop y PM2</h2>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card tarjeta-node h-100 p-4">
+            <h6 class="fw-bold verde-node mb-2"><i class="bi bi-database me-1"></i> Mongoose, Sequelize y Relación 1:N</h6>
+            <p class="small texto-suave mb-0">
+              <a href="https://mongoosejs.com/" target="_blank" rel="noopener">Mongoose</a> trabaja con documentos en MongoDB; <a href="https://sequelize.org/" target="_blank" rel="noopener">Sequelize</a> es ORM para bases SQL (MySQL, PostgreSQL, SQLite). En el inventario, <strong>USUARIO (1)</strong> se relaciona con <strong>PRODUCTO (N)</strong> mediante <code>usuarioId (FK)</code>.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card tarjeta-node h-100 p-4">
+            <h6 class="fw-bold verde-node mb-2"><i class="bi bi-shield-lock me-1"></i> Bcrypt, JWT y .env</h6>
+            <p class="small texto-suave mb-0">
+              <strong>Bcrypt</strong> genera un hash de contraseña (no cifra para descifrar). <strong>JWT</strong> es un token firmado para autenticación (sin datos secretos). <strong>dotenv</strong> carga variables desde <code>.env</code>, que debe ir en <code>.gitignore</code>.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card tarjeta-node h-100 p-4">
+            <h6 class="fw-bold verde-node mb-2"><i class="bi bi-arrow-repeat me-1"></i> Event Loop, async/await, FS y Errores</h6>
+            <p class="small texto-suave mb-0">
+              El Event Loop coordina callbacks y E/S (Timers, Pending callbacks, Poll, Check, Close callbacks) junto con <code>async/await</code>. El módulo <code>fs</code> maneja archivos, <code>Buffer</code> datos binarios y <code>Stream</code> archivos grandes; un middleware global centraliza errores.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card tarjeta-node h-100 p-4">
+            <h6 class="fw-bold verde-node mb-2"><i class="bi bi-terminal me-1"></i> Pruebas y PM2</h6>
+            <p class="small texto-suave mb-2">
+              Pruebas unitarias, de integración, de API y de errores con Jest, Mocha o Supertest. En producción, <a href="https://pm2.keymetrics.io/" target="_blank" rel="noopener">PM2</a> supervisa y reinicia el servidor:
+            </p>
+            <div class="caja-codigo p-2 small">
+              <code>pm2 start server.js --name tienda<br>pm2 status | pm2 logs tienda</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="py-4">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2 small texto-suave">
+      <div><strong>Girls System</strong> • Ingeniería en Sistemas • UBI La Paz</div>
+      <div class="d-flex gap-3">
+        <a href="https://nodejs.org/" target="_blank" rel="noopener">nodejs.org</a>
+        <a href="https://www.npmjs.com/" target="_blank" rel="noopener">npmjs.com</a>
+        <a href="https://expressjs.com/" target="_blank" rel="noopener">expressjs.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>S
